@@ -7,3 +7,5 @@ out2/
 bundle*.tar.gz
 transcripts.tar.gz
 node_modules/
+muse-usage.jsonl
+prompt-file.txt
